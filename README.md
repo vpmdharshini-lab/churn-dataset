@@ -64,6 +64,8 @@ data["Gender"] = data["Gender"].map({"Male":0,"Female":1})
 data["IsActiveMember"] = data["IsActiveMember"].map({"No":0,"Yes":1})
 Exploratory Data Analysis
 1. Age Distribution
+<img width="793" height="571" alt="Screenshot 2026-06-04 202917" src="https://github.com/user-attachments/assets/00a8b30c-b2e2-4792-b9ab-7f6c71298388" />
+
 
 Histogram showing customer age distribution.
 
@@ -74,6 +76,8 @@ Purpose:
 Understand customer age spread.
 Identify dominant age groups.
 2. Churn Count
+<img width="756" height="570" alt="Screenshot 2026-06-04 202931" src="https://github.com/user-attachments/assets/c9bb63e8-579d-41d6-a579-c5c191a40d93" />
+
 
 Bar chart showing:
 
@@ -85,6 +89,8 @@ Purpose:
 
 Understand class distribution.
 3. Churn Percentage
+<img width="540" height="491" alt="Screenshot 2026-06-04 203002" src="https://github.com/user-attachments/assets/5dbf9af4-9b69-4611-81ca-2277c696dd82" />
+
 
 Pie chart showing churn percentage.
 
@@ -94,6 +100,8 @@ Purpose:
 
 Visualize churn ratio.
 4. Balance vs Churn
+<img width="775" height="556" alt="Screenshot 2026-06-04 203015" src="https://github.com/user-attachments/assets/1d6c05b1-94d5-4d8c-b47c-379226f666de" />
+
 
 Scatter plot between account balance and churn.
 
@@ -103,6 +111,7 @@ Purpose:
 
 Observe relationship between balance and customer churn.
 5. Credit Score Distribution
+<img width="705" height="571" alt="Screenshot 2026-06-04 203027" src="https://github.com/user-attachments/assets/2ab1469e-7b21-416c-bb78-81490d3ba9fa" />
 
 Box plot of customer credit scores.
 
@@ -113,6 +122,8 @@ Purpose:
 Detect outliers.
 Analyze credit score spread.
 6. Correlation Heatmap
+<img width="797" height="677" alt="Screenshot 2026-06-04 203037" src="https://github.com/user-attachments/assets/046188b1-3c66-4a4c-94c3-9758e6bd06c6" />
+
 corr = data.corr(numeric_only=True)
 sns.heatmap(corr, annot=True)
 
